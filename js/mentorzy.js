@@ -161,11 +161,24 @@
   var previousButton = document.getElementById("mentorTrainersPrev");
   var nextButton = document.getElementById("mentorTrainersNext");
   var status = document.getElementById("mentorTrainersStatus");
+  var modal = document.getElementById("mentorTrainerModal");
+  var modalDialog = modal ? modal.querySelector(".mentor-trainer-modal-dialog") : null;
+  var modalContent = modal ? modal.querySelector(".mentor-trainer-modal-content") : null;
+  var modalClose = document.getElementById("mentorTrainerModalClose");
+  var modalImage = document.getElementById("mentorTrainerModalImage");
+  var modalInitials = document.getElementById("mentorTrainerModalInitials");
+  var modalTitle = document.getElementById("mentorTrainerModalTitle");
+  var modalPosition = document.getElementById("mentorTrainerModalPosition");
+  var modalCategories = document.getElementById("mentorTrainerModalCategories");
+  var modalDescription = document.getElementById("mentorTrainerModalDescription");
   var trainers = [];
   var categories = [];
   var activeCategory = "";
+  var lastModalTrigger = null;
 
-  if (!section || !total || !filters || !track || !previousButton || !nextButton || !status) return;
+  if (!section || !total || !filters || !track || !previousButton || !nextButton || !status ||
+      !modal || !modalDialog || !modalContent || !modalClose || !modalImage || !modalInitials || !modalTitle ||
+      !modalPosition || !modalCategories || !modalDescription) return;
 
   function cleanText(value) {
     return typeof value === "string" ? value.trim() : "";
@@ -193,6 +206,78 @@
     }).join("");
   }
 
+  function positionFor(trainer) {
+    if (trainer.position && trainer.company) return trainer.position + " @" + trainer.company;
+    return trainer.position || trainer.company;
+  }
+
+  function closeTrainerModal() {
+    if (modal.hidden) return;
+
+    modal.hidden = true;
+    modal.setAttribute("aria-hidden", "true");
+    document.body.classList.remove("mentor-trainer-modal-open");
+
+    if (lastModalTrigger) {
+      var lastCard = lastModalTrigger.closest(".mentor-trainer-card");
+      lastModalTrigger.setAttribute("aria-expanded", "false");
+      if (lastCard) {
+        lastCard.classList.toggle("is-modal-closed", lastCard.matches(":hover"));
+        lastCard.focus({ preventScroll: true });
+      }
+      lastModalTrigger = null;
+    }
+  }
+
+  function openTrainerModal(trainer, trigger) {
+    lastModalTrigger = trigger;
+    modalTitle.textContent = trainer.name;
+    modalPosition.textContent = positionFor(trainer);
+    modalPosition.hidden = !modalPosition.textContent;
+    modalDescription.textContent = trainer.description;
+    modalInitials.textContent = initialsFor(trainer.name);
+    modalCategories.innerHTML = "";
+
+    trainer.categories.forEach(function (category) {
+      var categoryItem = document.createElement("li");
+      categoryItem.textContent = category;
+      modalCategories.appendChild(categoryItem);
+    });
+    modalCategories.hidden = trainer.categories.length === 0;
+
+    modalImage.onload = function () {
+      modalImage.hidden = false;
+      modalInitials.hidden = true;
+    };
+    modalImage.onerror = function () {
+      modalImage.hidden = true;
+      modalInitials.hidden = false;
+    };
+
+    if (trainer.image) {
+      modalImage.alt = trainer.imageAlt || "Portret: " + trainer.name;
+      modalImage.hidden = true;
+      modalInitials.hidden = false;
+      modalImage.src = trainer.image;
+      if (modalImage.complete && modalImage.naturalWidth > 0) {
+        modalImage.hidden = false;
+        modalInitials.hidden = true;
+      }
+    } else {
+      modalImage.removeAttribute("src");
+      modalImage.alt = "";
+      modalImage.hidden = true;
+      modalInitials.hidden = false;
+    }
+
+    modal.hidden = false;
+    modal.setAttribute("aria-hidden", "false");
+    trigger.setAttribute("aria-expanded", "true");
+    document.body.classList.add("mentor-trainer-modal-open");
+    modalContent.scrollTop = 0;
+    modalClose.focus();
+  }
+
   function createTrainerCard(trainer) {
     var card = document.createElement("article");
     var inner = document.createElement("div");
@@ -203,7 +288,7 @@
     var frontName = document.createElement("h3");
     var frontNameHighlight = document.createElement("span");
     var frontRole = document.createElement("p");
-    var roleText = trainer.position + (trainer.company ? " @" + trainer.company : "");
+    var roleText = positionFor(trainer);
     var hasDescription = Boolean(trainer.description);
 
     card.className = "mentor-trainer-card" + (hasDescription ? " has-description" : "");
@@ -247,45 +332,50 @@
     inner.appendChild(front);
 
     if (hasDescription) {
-      var back = document.createElement("div");
-      var backName = document.createElement("h3");
-      var backNameHighlight = document.createElement("span");
+      var teaser = document.createElement("div");
+      var teaserName = document.createElement("h3");
+      var teaserNameHighlight = document.createElement("span");
       var description = document.createElement("p");
+      var moreButton = document.createElement("button");
 
-      back.className = "mentor-trainer-back";
-      backNameHighlight.textContent = trainer.name;
-      backName.appendChild(backNameHighlight);
-      back.appendChild(backName);
+      teaser.className = "mentor-trainer-teaser";
+      teaserNameHighlight.textContent = trainer.name;
+      teaserName.appendChild(teaserNameHighlight);
+      teaser.appendChild(teaserName);
 
       if (roleText.trim()) {
-        var backRole = document.createElement("p");
-        backRole.className = "mentor-trainer-role";
-        backRole.textContent = roleText.trim();
-        back.appendChild(backRole);
+        var teaserRole = document.createElement("p");
+        teaserRole.className = "mentor-trainer-role";
+        teaserRole.textContent = roleText.trim();
+        teaser.appendChild(teaserRole);
       }
 
       description.className = "mentor-trainer-description";
       description.textContent = trainer.description;
-      back.appendChild(description);
-      inner.appendChild(back);
+      teaser.appendChild(description);
 
-      card.tabIndex = 0;
-      card.setAttribute("role", "button");
-      card.setAttribute("aria-pressed", "false");
-      card.setAttribute("aria-label", trainer.name + " — kliknij, aby przeczytać opis");
-
-      var toggleFlip = function () {
-        var flipped = card.classList.toggle("is-flipped");
-        card.setAttribute("aria-pressed", flipped ? "true" : "false");
-      };
-
-      card.addEventListener("click", toggleFlip);
-      card.addEventListener("keydown", function (event) {
-        if (event.key === "Enter" || event.key === " ") {
-          event.preventDefault();
-          toggleFlip();
-        }
+      moreButton.type = "button";
+      moreButton.className = "mentor-trainer-more";
+      moreButton.textContent = "Zobacz więcej";
+      moreButton.setAttribute("aria-controls", "mentorTrainerModal");
+      moreButton.setAttribute("aria-expanded", "false");
+      moreButton.setAttribute("aria-label", "Zobacz pełny profil: " + trainer.name);
+      card.tabIndex = -1;
+      card.addEventListener("pointerleave", function () {
+        card.classList.remove("is-modal-closed");
       });
+      moreButton.addEventListener("focus", function () {
+        card.classList.remove("is-modal-closed");
+        card.classList.add("is-focus-preview");
+      });
+      moreButton.addEventListener("blur", function () {
+        card.classList.remove("is-focus-preview");
+      });
+      moreButton.addEventListener("click", function () {
+        openTrainerModal(trainer, moreButton);
+      });
+      teaser.appendChild(moreButton);
+      inner.appendChild(teaser);
     }
 
     card.appendChild(inner);
@@ -305,6 +395,15 @@
     return card.offsetWidth + gapValue;
   }
 
+  function updateArrowStates() {
+    var edgeThreshold = 2;
+    var maxScroll = Math.max(0, track.scrollWidth - track.clientWidth);
+    var canScroll = maxScroll > edgeThreshold;
+
+    previousButton.disabled = !canScroll || track.scrollLeft <= edgeThreshold;
+    nextButton.disabled = !canScroll || track.scrollLeft >= maxScroll - edgeThreshold;
+  }
+
   function updateCarouselControls() {
     var count = track.querySelectorAll(".mentor-trainer-card").length;
     var fitsInView = count > 0 && count <= cardsPerView();
@@ -312,6 +411,7 @@
     track.classList.toggle("is-centered", fitsInView);
     previousButton.hidden = fitsInView || count < 2;
     nextButton.hidden = fitsInView || count < 2;
+    updateArrowStates();
   }
 
   function renderCards() {
@@ -332,6 +432,7 @@
     }
 
     updateCarouselControls();
+    window.requestAnimationFrame(updateCarouselControls);
     track.setAttribute("aria-busy", "false");
     status.textContent = visible.length === 1
       ? "Wyświetlono jednego trenera."
@@ -373,6 +474,8 @@
     filters.hidden = true;
     previousButton.hidden = true;
     nextButton.hidden = true;
+    previousButton.disabled = true;
+    nextButton.disabled = true;
 
     var error = document.createElement("p");
     error.className = "mentor-trainers-message mentor-trainers-message-error";
@@ -398,6 +501,29 @@
 
   nextButton.addEventListener("click", function () {
     scrollTrack(1);
+  });
+
+  track.addEventListener("scroll", updateArrowStates, { passive: true });
+
+  modalClose.addEventListener("click", closeTrainerModal);
+
+  modal.addEventListener("click", function (event) {
+    if (event.target === modal) closeTrainerModal();
+  });
+
+  document.addEventListener("keydown", function (event) {
+    if (modal.hidden) return;
+
+    if (event.key === "Escape") {
+      event.preventDefault();
+      closeTrainerModal();
+      return;
+    }
+
+    if (event.key === "Tab") {
+      event.preventDefault();
+      modalClose.focus();
+    }
   });
 
   window.addEventListener("resize", updateCarouselControls);

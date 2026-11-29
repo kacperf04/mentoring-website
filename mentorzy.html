@@ -9,8 +9,11 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Kalam:wght@400;700&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="css/style.css?v=16" />
-<link rel="stylesheet" href="css/mentorzy.css?v=12" />
+<link rel="stylesheet" href="css/mentorzy.css?v=19" />
 <link rel="canonical" href="https://kanalstudencki.pl/mentorzy" />
+<!-- Uzupełnij po wdrożeniu integrations/google-apps-script/contact-form. -->
+<meta name="contact-form-endpoint" content="" />
+<meta name="contact-turnstile-site-key" content="" />
 </head>
 <body>
 
@@ -288,6 +291,90 @@
   </div>
 </section>
 
+<!-- ===================== KONTAKT ===================== -->
+<section class="mentor-contact" id="kontakt" aria-labelledby="mentorContactTitle">
+  <div class="mentor-contact-inner">
+    <div class="mentor-contact-media">
+      <img src="assets/mentorzy/contact-team.webp" alt="Zespół Fundacji Kanał Studencki" loading="lazy" decoding="async" />
+      <span class="mentor-contact-doodle mentor-contact-doodle-photo" aria-hidden="true">›››</span>
+    </div>
+
+    <div class="mentor-contact-content">
+      <header class="mentor-contact-heading">
+        <p>Masz pytania?</p>
+        <h2 id="mentorContactTitle">Napisz do nas!</h2>
+      </header>
+
+      <a class="mentor-contact-email" href="mailto:kontakt@kanalstudencki.pl">
+        <span aria-hidden="true">›</span>
+        kontakt@kanalstudencki.pl
+      </a>
+
+      <form class="mentor-contact-form" id="mentorContactForm" novalidate>
+        <div class="mentor-contact-row">
+          <div class="mentor-contact-field">
+            <label for="mentorContactName">Imię <span aria-hidden="true">*</span></label>
+            <input id="mentorContactName" name="name" type="text" autocomplete="name" minlength="2" maxlength="80" placeholder="Super imię" aria-describedby="mentorContactNameError" required />
+            <p class="mentor-contact-error" id="mentorContactNameError" data-error-for="name"></p>
+          </div>
+
+          <div class="mentor-contact-field">
+            <label for="mentorContactAudience">Kto się do nas zgłasza</label>
+            <input id="mentorContactAudience" name="audience" type="text" autocomplete="organization" maxlength="100" placeholder="Student, koło..." aria-describedby="mentorContactAudienceError" />
+            <p class="mentor-contact-error" id="mentorContactAudienceError" data-error-for="audience"></p>
+          </div>
+        </div>
+
+        <div class="mentor-contact-field">
+          <label for="mentorContactEmail">Adres e-mail <span aria-hidden="true">*</span></label>
+          <input id="mentorContactEmail" name="email" type="email" inputmode="email" autocomplete="email" maxlength="254" placeholder="mail@mailowy.pl" aria-describedby="mentorContactEmailError" required />
+          <p class="mentor-contact-error" id="mentorContactEmailError" data-error-for="email"></p>
+        </div>
+
+        <div class="mentor-contact-field">
+          <label for="mentorContactMessage">Opisz, z czym się do nas zgłaszasz <span aria-hidden="true">*</span></label>
+          <textarea id="mentorContactMessage" name="message" rows="5" minlength="10" maxlength="3000" placeholder="Zgłaszam się z czymś fajnym!" aria-describedby="mentorContactMessageHint mentorContactMessageError" required></textarea>
+          <p class="mentor-contact-hint" id="mentorContactMessageHint">Od 10 do 3000 znaków.</p>
+          <p class="mentor-contact-error" id="mentorContactMessageError" data-error-for="message"></p>
+        </div>
+
+        <div class="mentor-contact-trap" aria-hidden="true">
+          <label for="mentorContactWebsite">Strona internetowa</label>
+          <input id="mentorContactWebsite" name="website" type="text" tabindex="-1" autocomplete="off" />
+        </div>
+
+        <label class="mentor-contact-consent" for="mentorContactConsent">
+          <input id="mentorContactConsent" name="consent" type="checkbox" aria-describedby="mentorContactConsentError" required />
+          <span class="mentor-contact-check" aria-hidden="true"></span>
+          <span>Wyrażam zgodę na przetwarzanie danych zgodnie z naszą <a href="https://kanalstudencki.pl/polityka-prywatnosci/" target="_blank" rel="noopener">Polityką Prywatności</a>. <b aria-hidden="true">*</b></span>
+        </label>
+        <p class="mentor-contact-error mentor-contact-consent-error" id="mentorContactConsentError" data-error-for="consent"></p>
+
+        <div class="mentor-contact-turnstile" id="mentorContactTurnstile" aria-describedby="mentorContactTurnstileError"></div>
+        <p class="mentor-contact-error" id="mentorContactTurnstileError" data-error-for="turnstileToken"></p>
+
+        <div class="mentor-contact-actions">
+          <button class="mentor-contact-submit" id="mentorContactSubmit" type="submit">
+            <span>Wyślij</span>
+            <span class="mentor-contact-submit-spinner" aria-hidden="true"></span>
+          </button>
+          <p class="mentor-contact-status" id="mentorContactStatus" role="status" aria-live="polite"></p>
+        </div>
+      </form>
+
+      <div class="mentor-contact-success" id="mentorContactSuccess" role="status" hidden tabindex="-1">
+        <span aria-hidden="true">✓</span>
+        <div>
+          <h3>Wiadomość wysłana</h3>
+          <p>Dziękujemy! Odpowiemy najszybciej, jak to możliwe.</p>
+        </div>
+      </div>
+
+      <span class="mentor-contact-doodle mentor-contact-doodle-top" aria-hidden="true">›››</span>
+    </div>
+  </div>
+</section>
+
 <!-- ===================== FOOTER ===================== -->
 <footer>
   <div class="wrap foot-top">
@@ -342,6 +429,26 @@
   </div>
 </div>
 
+<!-- ========== POPUP TRENERA ========== -->
+<div class="mentor-trainer-modal" id="mentorTrainerModal" hidden aria-hidden="true">
+  <div class="mentor-trainer-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="mentorTrainerModalTitle" tabindex="-1">
+    <button class="mentor-trainer-modal-close" id="mentorTrainerModalClose" type="button" aria-label="Zamknij profil trenera">&times;</button>
+
+    <div class="mentor-trainer-modal-media">
+      <img id="mentorTrainerModalImage" alt="" hidden />
+      <span class="mentor-trainer-modal-initials" id="mentorTrainerModalInitials" aria-hidden="true"></span>
+    </div>
+
+    <div class="mentor-trainer-modal-content">
+      <p class="mentor-trainer-modal-kicker">Trener programu</p>
+      <h3 id="mentorTrainerModalTitle"></h3>
+      <p class="mentor-trainer-modal-position" id="mentorTrainerModalPosition"></p>
+      <ul class="mentor-trainer-modal-categories" id="mentorTrainerModalCategories" aria-label="Kategorie trenera"></ul>
+      <p class="mentor-trainer-modal-description" id="mentorTrainerModalDescription"></p>
+    </div>
+  </div>
+</div>
+
 <!-- =====================================================
    POPUP NEWSLETTER
 ===================================================== -->
@@ -372,6 +479,7 @@
 
 <script src="js/consent.js?v=3"></script>
 <script src="js/main.js?v=15"></script>
-<script src="js/mentorzy.js?v=3"></script>
+<script src="js/mentorzy.js?v=6"></script>
+<script src="js/contact-form.js?v=1"></script>
 </body>
 </html>
