@@ -8,12 +8,11 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Kalam:wght@400;700&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="css/style.css?v=16" />
-<link rel="stylesheet" href="css/mentorzy.css?v=19" />
+<link rel="stylesheet" href="css/style.css?v=17" />
+<link rel="stylesheet" href="css/mentorzy.css?v=21" />
 <link rel="canonical" href="https://kanalstudencki.pl/mentorzy" />
-<!-- Uzupełnij po wdrożeniu integrations/google-apps-script/contact-form. -->
-<meta name="contact-form-endpoint" content="" />
-<meta name="contact-turnstile-site-key" content="" />
+<meta name="contact-form-endpoint" content="https://script.google.com/macros/s/AKfycbwwbKucWv23uzoRH7zHYv3MlbeYrzXG0D6XNvLa83JrEyrLWoe5DhdB-S0_7vG6-9S1/exec" />
+<meta name="contact-turnstile-site-key" content="0x4AAAAAAGaE0CUR0v5xYPHu" />
 </head>
 <body>
 
@@ -55,7 +54,7 @@
         <img class="mentor-hero-underscore" src="assets/mentorzy/underscore.svg" alt="" aria-hidden="true" />
         <p class="mentor-hero-tagline">Twój czas, ich przyszłość</p>
         <a class="btn btn-orange button button-orange mentor-hero-cta" href="#mentor_i_trener">
-          Zgłoś się <b aria-hidden="true">↓</b>
+          Zgłoś się <span class="lucide-icon lucide-arrow-down" aria-hidden="true"></span>
         </a>
       </div>
 
@@ -73,13 +72,13 @@
 
   <div class="mentor-hero-marquee" aria-hidden="true">
     <div class="mentor-hero-marquee-track">
-      <span>Dziel się doświadczeniem</span><i>✦</i>
-      <span>Rozwijaj polskie talenty</span><i>✦</i>
-      <span>Dziel się wiedzą</span><i>✦</i>
-      <span>Inspiruj do działania</span><i>✦</i>
-      <span>Zgłoszenia otwarte</span><i>✦</i>
-      <span>Dziel się doświadczeniem</span><i>✦</i>
-      <span>Rozwijaj polskie talenty</span><i>✦</i>
+      <span>Dziel się doświadczeniem</span><span class="lucide-icon lucide-sparkle" aria-hidden="true"></span>
+      <span>Rozwijaj polskie talenty</span><span class="lucide-icon lucide-sparkle" aria-hidden="true"></span>
+      <span>Dziel się wiedzą</span><span class="lucide-icon lucide-sparkle" aria-hidden="true"></span>
+      <span>Inspiruj do działania</span><span class="lucide-icon lucide-sparkle" aria-hidden="true"></span>
+      <span>Zgłoszenia otwarte</span><span class="lucide-icon lucide-sparkle" aria-hidden="true"></span>
+      <span>Dziel się doświadczeniem</span><span class="lucide-icon lucide-sparkle" aria-hidden="true"></span>
+      <span>Rozwijaj polskie talenty</span><span class="lucide-icon lucide-sparkle" aria-hidden="true"></span>
     </div>
   </div>
 </section>
@@ -159,17 +158,17 @@
 
     <div class="mentor-paths-grid">
       <button class="mentor-path-card" type="button" data-path="marketing" aria-haspopup="dialog">
-        <span class="mentor-path-card-plus" aria-hidden="true">+</span>
+        <span class="mentor-path-card-plus" aria-hidden="true"><span class="lucide-icon lucide-plus" aria-hidden="true"></span></span>
         <span class="mentor-path-card-name">Marketing</span>
       </button>
 
       <button class="mentor-path-card" type="button" data-path="event-management" aria-haspopup="dialog">
-        <span class="mentor-path-card-plus" aria-hidden="true">+</span>
+        <span class="mentor-path-card-plus" aria-hidden="true"><span class="lucide-icon lucide-plus" aria-hidden="true"></span></span>
         <span class="mentor-path-card-name">Event<br />Management</span>
       </button>
 
       <button class="mentor-path-card" type="button" data-path="ai-engineering" aria-haspopup="dialog">
-        <span class="mentor-path-card-plus" aria-hidden="true">+</span>
+        <span class="mentor-path-card-plus" aria-hidden="true"><span class="lucide-icon lucide-plus" aria-hidden="true"></span></span>
         <span class="mentor-path-card-name">AI Engineering</span>
       </button>
 
@@ -280,11 +279,11 @@
     <div class="mentor-trainers-filters" id="mentorTrainersFilters" role="group" aria-label="Filtruj trenerów według obszaru"></div>
 
     <div class="mentor-trainers-carousel">
-      <button class="mentor-trainers-arrow mentor-trainers-arrow-prev" id="mentorTrainersPrev" type="button" aria-label="Pokaż poprzednich trenerów" hidden>‹</button>
+      <button class="mentor-trainers-arrow mentor-trainers-arrow-prev" id="mentorTrainersPrev" type="button" aria-label="Pokaż poprzednich trenerów" hidden><span class="lucide-icon lucide-chevron-left" aria-hidden="true"></span></button>
       <div class="mentor-trainers-track" id="mentorTrainersTrack" aria-busy="true">
         <p class="mentor-trainers-message">Ładujemy trenerów…</p>
       </div>
-      <button class="mentor-trainers-arrow mentor-trainers-arrow-next" id="mentorTrainersNext" type="button" aria-label="Pokaż kolejnych trenerów" hidden>›</button>
+      <button class="mentor-trainers-arrow mentor-trainers-arrow-next" id="mentorTrainersNext" type="button" aria-label="Pokaż kolejnych trenerów" hidden><span class="lucide-icon lucide-chevron-right" aria-hidden="true"></span></button>
     </div>
 
     <p class="sr-only" id="mentorTrainersStatus" role="status" aria-live="polite"></p>
@@ -296,7 +295,7 @@
   <div class="mentor-contact-inner">
     <div class="mentor-contact-media">
       <img src="assets/mentorzy/contact-team.webp" alt="Zespół Fundacji Kanał Studencki" loading="lazy" decoding="async" />
-      <span class="mentor-contact-doodle mentor-contact-doodle-photo" aria-hidden="true">›››</span>
+      <span class="mentor-contact-doodle mentor-contact-doodle-photo" aria-hidden="true"><span class="lucide-icon lucide-chevrons-right" aria-hidden="true"></span></span>
     </div>
 
     <div class="mentor-contact-content">
@@ -306,7 +305,7 @@
       </header>
 
       <a class="mentor-contact-email" href="mailto:kontakt@kanalstudencki.pl">
-        <span aria-hidden="true">›</span>
+        <span aria-hidden="true"><span class="lucide-icon lucide-chevron-right" aria-hidden="true"></span></span>
         kontakt@kanalstudencki.pl
       </a>
 
@@ -363,14 +362,14 @@
       </form>
 
       <div class="mentor-contact-success" id="mentorContactSuccess" role="status" hidden tabindex="-1">
-        <span aria-hidden="true">✓</span>
+        <span aria-hidden="true"><span class="lucide-icon lucide-check" aria-hidden="true"></span></span>
         <div>
           <h3>Wiadomość wysłana</h3>
           <p>Dziękujemy! Odpowiemy najszybciej, jak to możliwe.</p>
         </div>
       </div>
 
-      <span class="mentor-contact-doodle mentor-contact-doodle-top" aria-hidden="true">›››</span>
+      <span class="mentor-contact-doodle mentor-contact-doodle-top" aria-hidden="true"><span class="lucide-icon lucide-chevrons-right" aria-hidden="true"></span></span>
     </div>
   </div>
 </section>
@@ -419,7 +418,7 @@
 <!-- ========== POPUP ŚCIEŻKI MENTORINGOWEJ ========== -->
 <div class="mentor-path-modal" id="mentorPathModal" hidden aria-hidden="true">
   <div class="mentor-path-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="mentorPathModalTitle" tabindex="-1">
-    <button class="mentor-path-modal-close" id="mentorPathModalClose" type="button" aria-label="Zamknij opis ścieżki">&times;</button>
+    <button class="mentor-path-modal-close" id="mentorPathModalClose" type="button" aria-label="Zamknij opis ścieżki"><span class="lucide-icon lucide-x" aria-hidden="true"></span></button>
     <header class="mentor-path-modal-header">
       <p>Ścieżka mentoringowa</p>
       <h3 id="mentorPathModalTitle"></h3>
@@ -432,7 +431,7 @@
 <!-- ========== POPUP TRENERA ========== -->
 <div class="mentor-trainer-modal" id="mentorTrainerModal" hidden aria-hidden="true">
   <div class="mentor-trainer-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="mentorTrainerModalTitle" tabindex="-1">
-    <button class="mentor-trainer-modal-close" id="mentorTrainerModalClose" type="button" aria-label="Zamknij profil trenera">&times;</button>
+    <button class="mentor-trainer-modal-close" id="mentorTrainerModalClose" type="button" aria-label="Zamknij profil trenera"><span class="lucide-icon lucide-x" aria-hidden="true"></span></button>
 
     <div class="mentor-trainer-modal-media">
       <img id="mentorTrainerModalImage" alt="" hidden />
@@ -470,16 +469,16 @@
         <input type="text" name="website" id="popupWebsite" tabindex="-1" autocomplete="off" />
       </div>
       <button type="submit" class="btn btn-orange btn-sm popup-btn">
-        Powiadom mnie
-        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M1 7H13M13 7L7.5 1.5M13 7L7.5 12.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span class="button-label">Powiadom mnie</span>
+        <span class="lucide-icon lucide-arrow-right" aria-hidden="true"></span>
       </button>
     </form>
   </div>
 </div>
 
 <script src="js/consent.js?v=3"></script>
-<script src="js/main.js?v=15"></script>
-<script src="js/mentorzy.js?v=6"></script>
+<script src="js/main.js?v=16"></script>
+<script src="js/mentorzy.js?v=7"></script>
 <script src="js/contact-form.js?v=1"></script>
 </body>
 </html>

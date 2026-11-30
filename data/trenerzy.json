@@ -1,5 +1,5 @@
 {
-  "totalExperts": 24,
+  "totalExperts": 23,
   "categories": [
     "IT i dane",
     "Marketing",
@@ -8,20 +8,6 @@
     "Kompetencje miękkie"
   ],
   "trainers": [
-    {
-      "submittedAt": "2026-11-06 19:51:32",
-      "id": "aleksandra-kumorek",
-      "name": "Aleksandra Kumorek",
-      "position": "Privacy Specialist",
-      "company": "",
-      "categories": [
-        "IT i dane"
-      ],
-      "image": "",
-      "imageAlt": "",
-      "description": "Pracuję jako Privacy Specialist w międzynarodowej korporacji oraz jestem studentką V roku Prawa na UJ. Na co dzień zajmuję się ochroną danych osobowych, przede wszystkim realizacją praw osób, których dane dotyczą, m.in. prawa dostępu do danych i prawa do bycia zapomnianym oraz obsługą incydentów związanych z bezpieczeństwem danych i zarządzaniem ryzykiem.…",
-      "featured": true
-    },
     {
       "submittedAt": "2026-11-09 20:38:57",
       "id": "angelika-garczyk",
@@ -33,7 +19,7 @@
       ],
       "image": "assets/mentorzy/trenerzy/angelika-garczyk.webp",
       "imageAlt": "Portret: Angelika Garczyk",
-      "description": "Kiedy po studiach zderzyłam się z rzeczywistością rynku pracy, zamiast czekać na cud, postanowiłam zacząć budować swoją widoczność na LinkedInie. Dziś prowadzę własną firmę, występuję na konferencjach i szkolę innych z budowania marki osobistej i jestem przekonana, że bez LinkedIna moja kariera potoczyłaby się zupełnie inaczej. Tym bardziej dziwi mnie, że…",
+      "description": "Kiedy po studiach zderzyłam się z rzeczywistością rynku pracy, zamiast czekać na cud, postanowiłam zacząć budować swoją widoczność na LinkedInie. Dziś prowadzę własną firmę, występuję na konferencjach i szkolę innych z budowania marki osobistej i jestem przekonana, że bez LinkedIna moja kariera potoczyłaby się zupełnie inaczej. Tym bardziej dziwi mnie, że tak wielu młodych ludzi w Polsce wciąż nie dostrzega możliwości oraz przewagi, jakie daje ta platforma. Chcę to zmienić i pokazać im, że LinkedIn to nie tylko miejsce dla prezesów i rekruterów, ale przede wszystkim szansa, by zostać zauważonym, nawet jeśli dopiero zaczyna się swoją zawodową przygodę.",
       "featured": true
     },
     {
@@ -47,7 +33,7 @@
       ],
       "image": "assets/mentorzy/trenerzy/magdalena-kieferling.webp",
       "imageAlt": "Portret: Magdalena Kieferling",
-      "description": "Od ponad 20 lat obserwuję, jak bardzo umiejętność rozmowy wpływa na nasze życie: na odwagę, relacje, decyzje i szanse, które dostajemy. Przeszłam przez świat biznesu, zarządzania, komunikacji i mediów, napisałam trzy książki, w tym bestsellery, wystąpiłam na TEDx i dziś pracuję z liderami największych organizacji. Chciałabym przekazać młodym ludziom coś…",
+      "description": "Od ponad 20 lat obserwuję, jak bardzo umiejętność rozmowy wpływa na nasze życie: na odwagę, relacje, decyzje i szanse, które dostajemy. Przeszłam przez świat biznesu, zarządzania, komunikacji i mediów, napisałam trzy książki, w tym bestsellery, wystąpiłam na TEDx i dziś pracuję z liderami największych organizacji. Chciałabym przekazać młodym ludziom coś, czego sama chciałabym nauczyć się wcześniej: jak mówić o sobie, nie bać się zadawać pytań, rozmawiać z ludźmi, którzy wydają się onieśmielający, i nie rezygnować z własnego głosu. Bo czasem jedna rozmowa, jedno pytanie albo odwaga, żeby się odezwać, potrafią zmienić znacznie więcej, niż nam się wydaje.",
       "featured": true
     },
     {
@@ -76,7 +62,7 @@
       ],
       "image": "assets/mentorzy/trenerzy/borys-stelmaszyk.webp",
       "imageAlt": "Portret: Borys Stelmaszyk",
-      "description": "Heloł! Poza pracą żyję motoryzacją, szeroko pojętymi finansami i odkrywaniem nowych rzeczy :) Jakiś czas temu przekonałem się, jak dużo satysfakcji daje mi dzielenie się swoimi doświadczeniami z innymi, między innymi dlatego wypełniam ten formularz. Mimo młodego wieku zdążyłem już zdobyć niemałe doświadczenie w korporacjach i świecie nowych technologii. Po…",
+      "description": "Heloł! Poza pracą żyję motoryzacją, szeroko pojętymi finansami i odkrywaniem nowych rzeczy :) Jakiś czas temu przekonałem się, jak dużo satysfakcji daje mi dzielenie się swoimi doświadczeniami z innymi, między innymi dlatego wypełniam ten formularz. Mimo młodego wieku zdążyłem już zdobyć niemałe doświadczenie w korporacjach i świecie nowych technologii. Po drodze odbiłem się od wielu ścian i nieraz uczyłem się na własnych błędach. Właśnie tym chciałbym podzielić się ze studentami: konkretnie i zwięźle opowiedzieć, jak świadomie stawiać pierwsze kroki w karierze oraz radzić sobie z towarzyszącą im niepewnością.",
       "featured": false
     },
     {
@@ -90,7 +76,7 @@
       ],
       "image": "assets/mentorzy/trenerzy/anastazja-kochanowicz.webp",
       "imageAlt": "Portret: Anastazja Kochanowicz",
-      "description": "Od ponad 3 lat zajmuję się marketingiem, dokładniej Marketing Automation, a od 3 lat działam jako freelancerka. Do tego współorganizuję cykliczne wydarzenia marketingowe i prowadzę warsztaty dla studentów na jednej z uczelni wyższych. Chcę wspierać młodych ludzi, ponieważ sama chciałabym na początku dowiedzieć się o tym, co już wiem mając kilkuletnie…",
+      "description": "Od ponad 3 lat zajmuję się marketingiem, dokładniej Marketing Automation, a od 3 lat działam jako freelancerka. Do tego współorganizuję cykliczne wydarzenia marketingowe i prowadzę warsztaty dla studentów na jednej z uczelni wyższych. Chcę wspierać młodych ludzi, ponieważ sama chciałabym na początku dowiedzieć się o tym, co już wiem mając kilkuletnie doświadczenie zawodowe. Na pewno byłoby mi wtedy łatwiej, dlaczego więc nie podzielić się tym z innymi?",
       "featured": false
     },
     {
@@ -104,7 +90,7 @@
       ],
       "image": "assets/mentorzy/trenerzy/klaudia-stano.webp",
       "imageAlt": "Portret: Klaudia Stano",
-      "description": "Jestem analityczką danych i entuzjastką wizualizacji danych. Szkolę z data storytellingu i komunikacji danych. Prowadzę Klub Języka Danych – społeczność, w której entuzjaści danych (zarówno początkujący, jak i zaawansowani) mogą szlifować umiejętności wizualizacji i data storytellingu w regularnych wyzwaniach na prawdziwych danych. Zależy mi na tym, aby…",
+      "description": "Jestem analityczką danych i entuzjastką wizualizacji danych. Szkolę z data storytellingu i komunikacji danych. Prowadzę Klub Języka Danych – społeczność, w której entuzjaści danych (zarówno początkujący, jak i zaawansowani) mogą szlifować umiejętności wizualizacji i data storytellingu w regularnych wyzwaniach na prawdziwych danych. Zależy mi na tym, aby wartościowe analizy i rekomendacje nie przechodziły bez echa, a były naprawdę zauważane i doceniane.",
       "featured": false
     },
     {
@@ -118,7 +104,7 @@
       ],
       "image": "assets/mentorzy/trenerzy/patrycja-grupinska.webp",
       "imageAlt": "Portret: Patrycja Grupińska",
-      "description": "Parę lat temu byłam w tym samym miejscu, w którym są młode osoby szukające swojej drogi w świecie biznesu: które próbują przebić szklany sufit (który podobno nie istnieje). Mi się udało i teraz chętnie opowiadam swoją historię, łącząc przy tym dwa środowiska - biznes i akademię. Rozwijam się w obu tych obszarach. Z jednej strony budując swoją zawodową…",
+      "description": "Parę lat temu byłam w tym samym miejscu, w którym są młode osoby szukające swojej drogi w świecie biznesu: które próbują przebić szklany sufit (który podobno nie istnieje). Mi się udało i teraz chętnie opowiadam swoją historię, łącząc przy tym dwa środowiska - biznes i akademię. Rozwijam się w obu tych obszarach. Z jednej strony budując swoją zawodową karierę w łańcuchach dostaw, z drugiej - robiąc doktorat i szukając odpowiedzi na pytania, które pojawiały się w mojej głowie od paru lat. Zaczynałam jako listonoszka, później - pracując na magazynie pokochałam paczki i palety, a teraz z wytatuowanym kontenerem na kostce, niczym małym trofeum, rozwijam się z ogromną pasją i zaangażowaniem w świecie logistyki, transportu i łańcuchów dostaw.Przy okazji, łamię tę biznesową i akademicką sztywność, bo pasja i miłość do tego, co się robi nie może być przedstawiana ze sztucznie zgaszonym entuzjazmem 🌚 Więc robiąc to, co robię jestem w tym przede wszystkim sobą. Autentycznie. I to jest super.",
       "featured": false
     },
     {
@@ -132,7 +118,7 @@
       ],
       "image": "assets/mentorzy/trenerzy/agnieszka-kaniewska.webp",
       "imageAlt": "Portret: Agnieszka Kaniewska",
-      "description": "Jestem osobą, która lubi ludzi, dużo rozmawia, chętnie podejmuje nowe wyzwania i zdecydowanie nie potrafi długo siedzieć w miejscu. Lubię działać, szukać rozwiązań i sprawdzać się w nowych sytuacjach, nawet jeśli oznacza to wyjście poza własną strefę komfortu. W pracy przekonałam się, że najwięcej uczymy się nie wtedy, kiedy wszystko idzie zgodnie z planem…",
+      "description": "Jestem osobą, która lubi ludzi, dużo rozmawia, chętnie podejmuje nowe wyzwania i zdecydowanie nie potrafi długo siedzieć w miejscu. Lubię działać, szukać rozwiązań i sprawdzać się w nowych sytuacjach, nawet jeśli oznacza to wyjście poza własną strefę komfortu. W pracy przekonałam się, że najwięcej uczymy się nie wtedy, kiedy wszystko idzie zgodnie z planem, ale kiedy musimy poradzić sobie z czymś nieoczekiwanym. Chciałabym dzielić się z młodymi ludźmi właśnie takimi doświadczeniami – bez idealizowania rzeczywistości, za to z praktycznymi przykładami i sporą dawką pozytywnej energii. Jeśli dzięki naszym spotkaniom ktoś nabierze odwagi, żeby spróbować czegoś nowego, uznam to za duży sukces.",
       "featured": false
     },
     {
@@ -146,7 +132,7 @@
       ],
       "image": "assets/mentorzy/trenerzy/martyna-brzeszcz.webp",
       "imageAlt": "Portret: Martyna Brzeszcz",
-      "description": "Mam ponad 14 lat doświadczenia w marketingu digitalowym. Łączę trzy światy, bo pracowałam po stronie agencji, po stronie klienta (a właściwie różnych ;)), a obecnie jestem \"trzecią stroną\", czyli audytorką. Dzięki temu, że pracowałam w agencji jako accountka, mam szerokie doświadczenie w różnych obszarach marketingu i wiem, jak łączyć online z offline, jak…",
+      "description": "Mam ponad 14 lat doświadczenia w marketingu digitalowym. Łączę trzy światy, bo pracowałam po stronie agencji, po stronie klienta (a właściwie różnych ;)), a obecnie jestem \"trzecią stroną\", czyli audytorką. Dzięki temu, że pracowałam w agencji jako accountka, mam szerokie doświadczenie w różnych obszarach marketingu i wiem, jak łączyć online z offline, jak zaplanować event i jak zapisy z formularza na stronie, mogą przełożyć się na obecność na wydarzeniu. Potem zaczęłam specjalizować się bardziej w digitalu pracując inhouse m.in. dla Allegro czy Volkswagen Group. Teraz te doświadczenia przekładam na interesy innych klientów, wspierając ich współpracę z agencjami podczas kampanii online :) W międzyczasie odkryłam, że kocham uczyć - jestem obecnie wykładowczynią na UAM w Poznaniu, ale wykładałam także na WSB Merito czy Collegium da Vinci. I dlatego też chciałabym wspierać młodych ludzi - uważam, że wejście na dzisiejszy rynek pracy jest trudne, jeśli nie bardzo trudne, więc im więcej kompetencji będę mogła dołożyć im do \"koszyczka zawodowego\", tym będzie im trochę łatwiej. W końcu przed wyruszeniem w drogę należy zebrać drużynę :) ",
       "featured": false
     },
     {
@@ -160,7 +146,7 @@
       ],
       "image": "assets/mentorzy/trenerzy/joanka-stefaniak.webp",
       "imageAlt": "Portret: Joanka Stefaniak",
-      "description": "Pomagam sklepom internetowym i twórcom produktów cyfrowych robić reklamy, które są skuteczne. Mam 13 lat doświadczenia w marketingu. Specjalizuję się w Meta Ads dla eCommerce i obecności w social media. Tylko w 2025 roku wydałam dla moich klientów około 6 000 000 zł. Współpracuję z markami, które cenią konkrety i partnerskie podejście. Łączę rolę mentorki…",
+      "description": "Pomagam sklepom internetowym i twórcom produktów cyfrowych robić reklamy, które są skuteczne. Mam 13 lat doświadczenia w marketingu. Specjalizuję się w Meta Ads dla eCommerce i obecności w social media. Tylko w 2025 roku wydałam dla moich klientów około 6 000 000 zł. Współpracuję z markami, które cenią konkrety i partnerskie podejście. Łączę rolę mentorki, edukatorki i stratega. Z jednej strony prowadzę kampanie sprzedażowe, a z drugiej uczę, jak ogarniać je samodzielnie.",
       "featured": false
     },
     {
@@ -174,7 +160,7 @@
       ],
       "image": "assets/mentorzy/trenerzy/amelia-czerwik.webp",
       "imageAlt": "Portret: Amelia Czerwik",
-      "description": "Na co dzień tworzę treści dla marek w agencji Cheers Stories, a na swoich profilach nagrywam o tym, co sama lubię. Śmieję się, że nagrywam w pracy, a po pracy… też nagrywam :) Zaczynałam jako freelancerka w wieku 21 lat i byłam wtedy totalnym samoukiem. Z czasem zbudowałam własną bazę klientów i samodzielnie ogarniałam ich sociale od A do Z, od pomysłów i…",
+      "description": "Na co dzień tworzę treści dla marek w agencji Cheers Stories, a na swoich profilach nagrywam o tym, co sama lubię. Śmieję się, że nagrywam w pracy, a po pracy… też nagrywam :) Zaczynałam jako freelancerka w wieku 21 lat i byłam wtedy totalnym samoukiem. Z czasem zbudowałam własną bazę klientów i samodzielnie ogarniałam ich sociale od A do Z, od pomysłów i nagrań po publikację. Chciałabym wspierać innych i dzielić się tym, co sama chciałabym usłyszeć te kilka lat temu, kiedy stawiałam pierwsze kroki w marketingu i social mediach.",
       "featured": false
     },
     {
@@ -188,7 +174,7 @@
       ],
       "image": "assets/mentorzy/trenerzy/alicja-topolnicki.webp",
       "imageAlt": "Portret: Alicja Topolnicki",
-      "description": "Nie żyję pracą, ale pracuję by żyć. Znalazłam ścieżkę, dzięki której moja praca to nie jest tylko przykry obowiązek. Na co dzień zajmuję się rekrutacją - nie samym szukaniem i zatrunianiem osób, ale też wspieram klientów w definiowaniu procesów rekrutacyjnych, a w firmie... a firmie zajmuję się tym, czym trzeba od rekrutacji, po ogarnianie dofinansowań :)",
+      "description": "Nie żyję pracą, ale pracuję by żyć. Znalazłam ścieżkę, dzięki której moja praca to nie jest tylko przykry obowiązek. Na co dzień zajmuję się rekrutacją - nie samym szukaniem i zatrunianiem osób, ale też wspieram klientów w definiowaniu procesów rekrutacyjnych, a w firmie... a firmie zajmuję się tym, czym trzeba od rekrutacji, po ogarnianie dofinansowań :) ",
       "featured": false
     },
     {
@@ -217,7 +203,7 @@
       ],
       "image": "assets/mentorzy/trenerzy/gabriela-sobczak.webp",
       "imageAlt": "Portret: Gabriela Sobczak",
-      "description": "Od ponad 8 lat jestem związana z branżą HR, wcześniej pracując w agencji rekrutacyjnej, obecnie w HR wewnętrznym w firmie z branży IT. Na co dzień wspieram pracowników w rozwoju, organizuję szkolenia z kompetencji miękkich, prowadzę procesy rekrutacyjne oraz dbam o odpowiednie wdrożenie nowych osób do naszej firmy. Żyjemy w czasach dużej zmienności, gdzie…",
+      "description": "Od ponad 8 lat jestem związana z branżą HR, wcześniej pracując w agencji rekrutacyjnej, obecnie w HR wewnętrznym w firmie z branży IT. Na co dzień wspieram pracowników w rozwoju, organizuję szkolenia z kompetencji miękkich, prowadzę procesy rekrutacyjne oraz dbam o odpowiednie wdrożenie nowych osób do naszej firmy. Żyjemy w czasach dużej zmienności, gdzie konieczna jest ciągła adaptacja do zmieniających się celów biznesowych i oczekiwań. Chciałabym wspierać młode osoby, które chcą postawić swoje pierwsze kroki w tej trudnej i zarazem bardzo ciekawej branży, jaką jest HR :)",
       "featured": false
     },
     {
@@ -246,7 +232,7 @@
       ],
       "image": "assets/mentorzy/trenerzy/maja-sajdak.webp",
       "imageAlt": "Portret: Maja Sajdak",
-      "description": "Od ponad 17 lat pracuję na Uniwersytecie Ekonomicznym w Poznaniu i wciąż fascynuje mnie to samo pytanie: jak ludzie i firmy radzą sobie ze zmianą i dlaczego niektórym wychodzi to lepiej niż innym. Badam to, uczę tego i prowadzę warsztaty, a od lat opiekuję się też kołem naukowym Compertus. Ta praca z młodymi ludźmi daje mi chyba najwięcej satysfakcji. Lubię…",
+      "description": "Od ponad 17 lat pracuję na Uniwersytecie Ekonomicznym w Poznaniu i wciąż fascynuje mnie to samo pytanie: jak ludzie i firmy radzą sobie ze zmianą i dlaczego niektórym wychodzi to lepiej niż innym. Badam to, uczę tego i prowadzę warsztaty, a od lat opiekuję się też kołem naukowym Compertus. Ta praca z młodymi ludźmi daje mi chyba najwięcej satysfakcji. Lubię moment, w którym ktoś odkrywa, co go naprawdę kręci, i zaczyna iść własną drogą, a ja mogę mu w tym trochę pomóc. Poza uczelnią chodzę po górach, które nauczyły mnie, że do każdego celu najlepiej dochodzić krok po kroku.",
       "featured": false
     },
     {
@@ -261,7 +247,7 @@
       ],
       "image": "assets/mentorzy/trenerzy/marta-krzeslak.webp",
       "imageAlt": "Portret: Marta Krześlak",
-      "description": "HRem jestem z zawodu, ale też z zainteresowań. Na co dzień pracuje z ludźmi - wspierając ich rozwój, układając procesy personalne i zarządzając szkoleniami, ale też prowadząc procesy rekrutacji. Ciekawią mnie ludzie to jak się komunikujemy i jak zmieniają się warunki pracy, ale też cały świat pracy - zwłaszcza w kwestiach technologiczno-socjologicznych.…",
+      "description": "HRem jestem z zawodu, ale też z zainteresowań. Na co dzień pracuje z ludźmi - wspierając ich rozwój, układając procesy personalne i zarządzając szkoleniami, ale też prowadząc procesy rekrutacji. Ciekawią mnie ludzie to jak się komunikujemy i jak zmieniają się warunki pracy, ale też cały świat pracy - zwłaszcza w kwestiach technologiczno-socjologicznych. Wiedzę czerpię z książek, dyskusji i doświadczeń. Lubię się uczyć i uczyć innych. Uważam, że w dzisiejszych czasach rozmowy i mentoring są nam wszystkim szczególnie potrzebne! Team: koty, kawa i FC Barcelona, a dla relaksu lubię chodzić i gapić się na świat.",
       "featured": false
     },
     {
@@ -276,7 +262,7 @@
       ],
       "image": "assets/mentorzy/trenerzy/gabriel-chrostowski.webp",
       "imageAlt": "Portret: Gabriel Chrostowski",
-      "description": "W skrócie: zajmuję się analizą danych ekonomicznych. Łączę pracę analityczną i dziennikarską. Piszę raporty, tworzę analizy dotyczące makroekonomii, technologii, zmian społecznych, ekonomicznych i politycznych. Lubię poszukać dziury w całym, sprawdzić co w trawie piszczy. Jestem współautorem wielu raportów, które nadają tempo debacie ekonomicznej, m.in.…",
+      "description": "W skrócie: zajmuję się analizą danych ekonomicznych. Łączę pracę analityczną i dziennikarską. Piszę raporty, tworzę analizy dotyczące makroekonomii, technologii, zmian społecznych, ekonomicznych i politycznych. Lubię poszukać dziury w całym, sprawdzić co w trawie piszczy. Jestem współautorem wielu raportów, które nadają tempo debacie ekonomicznej, m.in. \"Nowy model rozwoju Polski\" oraz \"Smutny koniec Orbanomiki. Lekcje z węgierskiej stagnacji\".",
       "featured": true
     },
     {
@@ -290,7 +276,7 @@
       ],
       "image": "assets/mentorzy/trenerzy/michalina-kotowicz-manko.webp",
       "imageAlt": "Portret: Michalina Kotowicz-Mańko",
-      "description": "Na co dzień pracuję przy dużych projektach i zmianach w organizacjach, a od kilku lat coraz mocniej angażuję się w edukację, mentoring i rozwój młodych ludzi. Lubię łączyć doświadczenie z praktyki z tym, czego sama nauczyłam się po drodze, także na własnych błędach. Wierzę, że młodym osobom często nie brakuje talentu, tylko kogoś, kto pomoże im zobaczyć…",
+      "description": "Na co dzień pracuję przy dużych projektach i zmianach w organizacjach, a od kilku lat coraz mocniej angażuję się w edukację, mentoring i rozwój młodych ludzi. Lubię łączyć doświadczenie z praktyki z tym, czego sama nauczyłam się po drodze, także na własnych błędach. Wierzę, że młodym osobom często nie brakuje talentu, tylko kogoś, kto pomoże im zobaczyć możliwości, nazwać mocne strony i zrobić pierwszy krok. Dlatego chcę prowadzić warsztaty, dzielić się doświadczeniem i pokazywać, że nawet ambitne cele można osiągać krok po kroku.",
       "featured": false
     },
     {
@@ -318,7 +304,7 @@
       ],
       "image": "assets/mentorzy/trenerzy/daria-aniol.webp",
       "imageAlt": "Portret: Daria Anioł",
-      "description": "Od 10 lat pomagam markom odnaleźć swój głos w mediach społecznościowych, łącząc kreatywne pomysły z konkretnym planem działania. Na co dzień żyję światem short wideo, współpracą z twórcami i budowaniem marek od zera. Chcę wspierać młodych ludzi, bo wiem, jak trudno na starcie przełożyć wiedzę ze szkoleń na rynkową praktykę i nie zgubić się w branżowym…",
+      "description": "Od 10 lat pomagam markom odnaleźć swój głos w mediach społecznościowych, łącząc kreatywne pomysły z konkretnym planem działania. Na co dzień żyję światem short wideo, współpracą z twórcami i budowaniem marek od zera. Chcę wspierać młodych ludzi, bo wiem, jak trudno na starcie przełożyć wiedzę ze szkoleń na rynkową praktykę i nie zgubić się w branżowym szumie. 🖤 Chętnie podzielę się tym, co u mnie zadziałało (i czego lepiej unikać), żeby ułatwić komuś postawienie pierwszych kroków w tym świecie.",
       "featured": false
     },
     {
@@ -333,7 +319,7 @@
       ],
       "image": "assets/mentorzy/trenerzy/nikola-sobon.webp",
       "imageAlt": "Portret: Nikola Soboń",
-      "description": "Od 7 lat pasjonuję się działalnością społeczną opartą w szczególności o zarządzanie projektami. Realizowałam projekty z zakresu m.in. edukacji, ekologii, wsparcia dziewcząt, a obecnie od 5 lat przede wszystkim w obszarze empatii - coroczne zbiórki karteczek z empatycznym przesłaniem, konferencje, e-booki, badania społeczne. Buduję strategię rozwoju fundacji…",
+      "description": "Od 7 lat pasjonuję się działalnością społeczną opartą w szczególności o zarządzanie projektami. Realizowałam projekty z zakresu m.in. edukacji, ekologii, wsparcia dziewcząt, a obecnie od 5 lat przede wszystkim w obszarze empatii - coroczne zbiórki karteczek z empatycznym przesłaniem, konferencje, e-booki, badania społeczne. Buduję strategię rozwoju fundacji oraz planuję komunikację i social media organizacji. Chcę wspierać młode osoby, bo wiem, jakich umiejętności i wiedzy brakowało mi, gdy ja zaczynałam. Chcę podzielić się wszystkim, co udało mi się nauczyć, żeby pomóc innym w spełnianiu marzeń i dzielenia się dobrem.",
       "featured": false
     },
     {
@@ -348,7 +334,7 @@
       ],
       "image": "assets/mentorzy/trenerzy/damian-kasperski.webp",
       "imageAlt": "Portret: Damian Kasperski",
-      "description": "Na co dzień pracuję w Dziale Ekspansji Żabka Polska, gdzie łączę dane z różnych systemów, buduję raporty i aplikacje oraz automatyzuję zadania, żeby ułatwiać pracę innym. Studiowałem ekonomię i prawo, a później finanse i rachunkowość, i początkowo planowałem karierę w doradztwie podatkowym. Moja droga prowadziła przez staże w kancelariach, samodzielną naukę…",
+      "description": "Na co dzień pracuję w Dziale Ekspansji Żabka Polska, gdzie łączę dane z różnych systemów, buduję raporty i aplikacje oraz automatyzuję zadania, żeby ułatwiać pracę innym. Studiowałem ekonomię i prawo, a później finanse i rachunkowość, i początkowo planowałem karierę w doradztwie podatkowym. Moja droga prowadziła przez staże w kancelariach, samodzielną naukę Power BI, staż i pracę kontrolera w Volkswagen Group Polska oraz stanowisko Power BI Developera w Antdata. Dziś dużą część rozwiązań tworzę we współpracy z agentami AI, łącząc znajomość technologii ze zrozumieniem potrzeb biznesu. Chcę wspierać studentów, bo sam szukałem swojej drogi zawodowej i chciałbym pomóc im poznać codzienność pracy z danymi, dostrzec wartość własnych umiejętności i zaplanować pierwsze kroki",
       "featured": false
     }
   ]

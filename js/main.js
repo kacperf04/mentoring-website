@@ -150,6 +150,8 @@
     const emailInput = form.email.value;
     const honeyPot = form.website.value;
     const submitButton = form.querySelector('button[type="submit"]');
+    const submitLabel = submitButton.querySelector(".button-label");
+    const defaultSubmitLabel = submitLabel.textContent;
 
     const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
     if (!emailRegex.test(emailInput)) {
@@ -173,7 +175,7 @@
       return;
     }
 
-    submitButton.textContent = "Zapisuję...";
+    submitLabel.textContent = "Zapisuję...";
     submitButton.classList.toggle("btn-orange-disabled");
     submitButton.disabled = true;
 
@@ -199,12 +201,12 @@
           popup.dispatchEvent(new Event("newsletter:success"));
         }
       } else {
-        showToast(result.message || "Coś poszło nie tak :( Spróbuj ponownie", "error");
+        showToast(result.message || "Coś poszło nie tak. Spróbuj ponownie.", "error", result.message ? "" : "frown");
       }
     } catch (error) {
-      showToast("Błąd połączenia :( Spróbuj ponownie", "error");
+      showToast("Błąd połączenia. Spróbuj ponownie.", "error", "frown");
     } finally {
-      submitButton.textContent = "Powiadom mnie";
+      submitLabel.textContent = defaultSubmitLabel;
       submitButton.classList.toggle("btn-orange-disabled");
       submitButton.disabled = false;
     }
@@ -215,12 +217,19 @@
     form.addEventListener("submit", handleNewsletterFormSubmit);
   });
 
-  function showToast(message, type="success") {
+  function showToast(message, type="success", iconName) {
     const container = document.getElementById("toast-container");
 
     const toast = document.createElement("div");
     toast.className = `toast ${type}`;
     toast.textContent = message;
+
+    if (iconName) {
+      const icon = document.createElement("span");
+      icon.className = `lucide-icon lucide-${iconName}`;
+      icon.setAttribute("aria-hidden", "true");
+      toast.prepend(icon);
+    }
 
     container.appendChild(toast);
 
@@ -591,9 +600,11 @@ const popup = document.getElementById("popupNews");
       payload.form_started_at = String(formStartedAt);
       payload.submission_id = submissionId;
 
+      var submitLabel = formSubmit.querySelector(".button-label");
+      var defaultSubmitLabel = submitLabel.textContent;
       formSubmit.disabled = true;
       formSubmit.classList.add("btn-orange-disabled");
-      formSubmit.innerHTML = "Wysyłam...";
+      submitLabel.textContent = "Wysyłam...";
 
       try {
         payload.challenge = await getSubmissionChallenge(endpoint);
@@ -632,7 +643,7 @@ const popup = document.getElementById("popupNews");
       } finally {
         formSubmit.disabled = false;
         formSubmit.classList.remove("btn-orange-disabled");
-        formSubmit.innerHTML = 'Wyślij zgłoszenie <span aria-hidden="true">↗</span>';
+        submitLabel.textContent = defaultSubmitLabel;
       }
     });
 

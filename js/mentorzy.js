@@ -234,7 +234,7 @@
     modalTitle.textContent = trainer.name;
     modalPosition.textContent = positionFor(trainer);
     modalPosition.hidden = !modalPosition.textContent;
-    modalDescription.textContent = trainer.description;
+    renderTrainerDescription(modalDescription, trainer.description);
     modalInitials.textContent = initialsFor(trainer.name);
     modalCategories.innerHTML = "";
 
@@ -276,6 +276,28 @@
     document.body.classList.add("mentor-trainer-modal-open");
     modalContent.scrollTop = 0;
     modalClose.focus();
+  }
+
+  var descriptionIcons = {
+    "🌚": ["moon", "księżyc"],
+    "🖤": ["heart", "czarne serce"],
+    ":)": ["smile", "uśmiech"],
+    ";)": ["smile", "mrugnięcie"]
+  };
+
+  function renderTrainerDescription(element, description) {
+    var parts = description.split(/(🌚|🖤|:\)|;\))/u).map(function (part, index) {
+      if (index % 2 === 0) return part;
+
+      var [name, label] = descriptionIcons[part];
+      var icon = document.createElement("span");
+      icon.className = "lucide-icon lucide-" + name;
+      icon.setAttribute("role", "img");
+      icon.setAttribute("aria-label", label);
+      return icon;
+    });
+
+    element.replaceChildren(...parts);
   }
 
   function createTrainerCard(trainer) {
@@ -351,7 +373,7 @@
       }
 
       description.className = "mentor-trainer-description";
-      description.textContent = trainer.description;
+      renderTrainerDescription(description, trainer.description);
       teaser.appendChild(description);
 
       moreButton.type = "button";

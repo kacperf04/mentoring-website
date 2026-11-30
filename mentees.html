@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Kalam:wght@400;700&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="css/style.css?v=16" />
+<link rel="stylesheet" href="css/style.css?v=17" />
 <link rel="canonical" href="https://kanalstudencki.pl/mentees" />
 </head>
 <body>
@@ -72,7 +72,7 @@
 
     <div class="path-toggle reveal" role="tablist" aria-label="Wybór roli">
       <button class="pt-btn active" id="tabSpec" role="tab" aria-selected="true" data-path="spec">Mentee</button>
-      <button class="pt-btn" id="tabLider" role="tab" aria-selected="false" data-path="lider">Mentee Lider <span class="pt-star" aria-hidden="true">★</span></button>
+      <button class="pt-btn" id="tabLider" role="tab" aria-selected="false" data-path="lider">Mentee Lider <span class="lucide-icon lucide-star pt-star" aria-hidden="true"></span></button>
       <span class="pt-slider" aria-hidden="true"></span>
     </div>
 
@@ -91,7 +91,7 @@
           </ul>
         </div>
         <div class="role-panel" id="roleLider">
-          <h3>Mentee Lider <span class="role-star">★</span></h3>
+          <h3>Mentee Lider <span class="lucide-icon lucide-star role-star" aria-hidden="true"></span></h3>
           <p class="role-lead">Prowadzisz kilkuosobowy zespół i odpowiadasz za projekt od startu do efektu. Więcej odpowiedzialności  i najszybszy wzrost w programie.</p>
           <b class="role-sub">Czym się zajmujesz:</b>
           <ul class="role-list">
@@ -118,7 +118,7 @@
           </div>
 
           <div class="tl-step tl-lider" data-stage="L">
-            <div class="tl-dot dot-star"><span>★</span></div>
+            <div class="tl-dot dot-star"><span class="lucide-icon lucide-star" aria-hidden="true"></span></div>
             <div class="tl-body">
 
               <h4>Nagranie liderskie <span class="tl-badge">tylko Lider</span></h4>
@@ -160,7 +160,7 @@
           <input type="text" name="website" id="newsWebsite" tabindex="-1" autocomplete="off" />
         </div>
 
-        <button type="submit" class="btn btn-orange btn-lg">Powiadom mnie <span aria-hidden="true">→</span></button>
+        <button type="submit" class="btn btn-orange btn-lg"><span class="button-label">Powiadom mnie</span> <span class="lucide-icon lucide-arrow-right" aria-hidden="true"></span></button>
       </div>
     </form>
   </div>
@@ -183,7 +183,7 @@
       <span class="application-role-label">Wypełniasz zgłoszenie jako:</span>
       <div class="application-role-buttons">
         <button class="application-role-btn active" id="applicationRoleMentee" type="button" role="tab" aria-selected="true" aria-controls="menteeApplicationForm" data-form-role="mentee">Mentee</button>
-        <button class="application-role-btn" id="applicationRoleLeader" type="button" role="tab" aria-selected="false" aria-controls="leaderApplicationForm" data-form-role="leader">Mentee Lider <span class="pt-star" aria-hidden="true">★</span></button>
+        <button class="application-role-btn" id="applicationRoleLeader" type="button" role="tab" aria-selected="false" aria-controls="leaderApplicationForm" data-form-role="leader">Mentee Lider <span class="lucide-icon lucide-star pt-star" aria-hidden="true"></span></button>
       </div>
     </div>
 
@@ -362,7 +362,7 @@
           <div class="form-actions">
             <button class="btn btn-ghost" type="button" id="menteePrev" hidden>Wstecz</button>
             <button class="btn btn-orange" type="button" id="menteeNext">Dalej</button>
-            <button class="btn btn-orange" type="submit" id="menteeSubmit" hidden>Wyślij zgłoszenie</button>
+            <button class="btn btn-orange" type="submit" id="menteeSubmit" hidden><span class="button-label">Wyślij zgłoszenie</span> <span class="lucide-icon lucide-arrow-up-right" aria-hidden="true"></span></button>
           </div>
         </div>
       </form>
@@ -585,20 +585,20 @@
           <div class="form-actions">
             <button class="btn btn-ghost" type="button" id="leaderPrev" hidden>Wstecz</button>
             <button class="btn btn-orange" type="button" id="leaderNext">Dalej</button>
-            <button class="btn btn-orange" type="submit" id="leaderSubmit" hidden>Wyślij zgłoszenie</button>
+            <button class="btn btn-orange" type="submit" id="leaderSubmit" hidden><span class="button-label">Wyślij zgłoszenie</span> <span class="lucide-icon lucide-arrow-up-right" aria-hidden="true"></span></button>
           </div>
         </div>
       </form>
 
       <div class="application-success" id="menteeApplicationSuccess" hidden>
-        <span class="success-mark" aria-hidden="true">✓</span>
+        <span class="success-mark" aria-hidden="true"><span class="lucide-icon lucide-check" aria-hidden="true"></span></span>
         <p class="kicker k-green">Zgłoszenie wysłane</p>
         <h3>Dzięki za zaufanie!</h3>
         <p>Odezwiemy się do Ciebie na podany adres e-mail. Trzymamy kciuki!</p>
       </div>
 
       <div class="application-success" id="leaderApplicationSuccess" hidden>
-        <span class="success-mark" aria-hidden="true">✓</span>
+        <span class="success-mark" aria-hidden="true"><span class="lucide-icon lucide-check" aria-hidden="true"></span></span>
         <p class="kicker k-green">Zgłoszenie wysłane</p>
         <h3>Dzięki za zaufanie!</h3>
         <p>Odezwiemy się do Ciebie na podany adres e-mail. Trzymamy kciuki za Twoją liderską ścieżkę!</p>
@@ -672,7 +672,7 @@
           <div style="display: none;" aria-hidden="true">
             <input type="text" name="website" id="newsWebsite" tabindex="-1" autocomplete="off" />
           </div>
-          <button type="submit" class="btn btn-orange">Powiadom mnie <span aria-hidden="true">→</span></button>
+          <button type="submit" class="btn btn-orange"><span class="button-label">Powiadom mnie</span> <span class="lucide-icon lucide-arrow-right" aria-hidden="true"></span></button>
         </form>
         <p class="news-msg" id="newsMsg" aria-live="polite"></p>
         <p class="news-legal">Zapisując się, zgadzasz się na kontakt mailowy od Fundacji Kanał Studencki w sprawie programu.</p>
@@ -726,7 +726,7 @@
 <div id="roleSheet" class="role-sheet-overlay" hidden>
   <div class="role-sheet" role="dialog" aria-modal="true" aria-labelledby="roleSheetTitle">
     <div class="role-sheet-handle"></div>
-    <button class="role-sheet-close" id="roleSheetClose" aria-label="Zamknij">&times;</button>
+    <button class="role-sheet-close" id="roleSheetClose" aria-label="Zamknij"><span class="lucide-icon lucide-x" aria-hidden="true"></span></button>
     <span class="role-sheet-icon" id="roleSheetIcon"></span>
     <h3 id="roleSheetTitle"></h3>
     <p id="roleSheetDesc"></p>
@@ -754,14 +754,14 @@
         <input type="text" name="website" id="popupWebsite" tabindex="-1" autocomplete="off" />
       </div>
       <button type="submit" class="btn btn-orange btn-sm popup-btn">
-        Powiadom mnie
-        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M1 7H13M13 7L7.5 1.5M13 7L7.5 12.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span class="button-label">Powiadom mnie</span>
+        <span class="lucide-icon lucide-arrow-right" aria-hidden="true"></span>
       </button>
     </form>
   </div>
 </div>
 
 <script src="js/consent.js?v=3"></script>
-<script src="js/main.js?v=15"></script>
+<script src="js/main.js?v=16"></script>
 </body>
 </html>
